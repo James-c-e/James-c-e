@@ -68,6 +68,7 @@ p { color: var(--muted); }
 .entry h1 { max-width: none; margin-top: 1.25rem; font-size: clamp(2.65rem, 6vw, 4.5rem); }
 .entry-content { margin-top: 2rem; overflow-wrap: anywhere; }
 .entry-content h2 { margin-top: 2rem; font-size: 1.45rem; letter-spacing: -.015em; }
+.entry-content h3 { margin-top: 1.5rem; }
 .entry-content p, .entry-content ul, .entry-content ol { margin-top: .65rem; }
 .entry-content img { max-width: 100%; height: auto; }
 .entry .intro { max-width: none; }

@@ -21,6 +21,7 @@ This is not my first private cloud build but I wanted to formalise the work I've
 
 In the past I've used rack mounted servers either from HP or Dell, whilst these work fine and would be preferable at work, they are far too big and noisey at home! 
 
+
 ### Hardware
 
 What I will be using:
@@ -44,6 +45,7 @@ Once I start going into the tech stack it will also make more sense!
 Finally your router should have be able to segment your network using VLANs, inspect network traffic and deny/allow it and preform as a VPN gateway. Now you could outsource all of these features to free alternatives hosted on the Kubernetes cluster however as I have additional devices on my network, this approach of using an advanced home router makes it easier for me to manage.
 
 We will actually be taking advantage of an additional VPN gateway hosted inside the cluster but I will get into that more later.
+
 
 ### Software
 

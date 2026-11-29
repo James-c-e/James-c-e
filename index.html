@@ -5,93 +5,8 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="James's personal site for projects and engineering notes.">
   <title>James | Projects & Engineering Journal</title>
-  <style>
-    :root {
-      color-scheme: dark;
-      --background: #111723;
-      --surface: #1b2435;
-      --text: #f0f4ff;
-      --muted: #b7c4d8;
-      --accent: #8cf2d3;
-      --line: #3a4960;
-      --measure: 72rem;
-      font-family: system-ui, sans-serif;
-      line-height: 1.6;
-    }
-    *, *::before, *::after { box-sizing: border-box; }
-    body { margin: 0; background: var(--background); color: var(--text); }
-    a { color: var(--accent); text-underline-offset: .24em; }
-    a:hover { text-decoration-thickness: .15em; }
-    :focus-visible { outline: 2px solid var(--accent); outline-offset: 5px; }
-    .wrap { width: min(var(--measure), calc(100% - 3rem)); margin-inline: auto; }
-    .skip { position: absolute; top: .5rem; left: .5rem; z-index: 2; padding: .5rem 1rem; background: var(--background); }
-    .skip:not(:focus) { clip-path: inset(50%); }
-    .site-header { border-bottom: 1px solid var(--line); }
-    .site-header .wrap, nav ul { display: flex; align-items: center; flex-wrap: wrap; }
-    .site-header .wrap { justify-content: space-between; gap: .25rem 2rem; padding-block: .65rem; }
-    nav ul { list-style: none; margin: 0; padding: 0; gap: 0 1.4rem; }
-    nav a, .brand { display: inline-flex; align-items: center; min-height: 44px; text-decoration: none; }
-    nav a { color: var(--text); font-size: .925rem; }
-    nav a:hover { color: var(--accent); }
-    .brand { gap: .65rem; color: var(--text); font-weight: 750; }
-    .brand-mark, .label, .meta, .flow li { font-family: ui-monospace, Consolas, monospace; }
-    .brand-mark { color: var(--accent); font-weight: 500; }
-    .hero {
-      background: radial-gradient(ellipse at 78% 25%, #233652, transparent 62%), var(--background);
-      padding-block: clamp(3.5rem, 9vw, 7rem) clamp(5.5rem, 12vw, 10rem);
-    }
-    .hero .wrap { display: grid; grid-template-columns: 1.4fr 1fr; align-items: center; gap: clamp(2rem, 7vw, 6rem); }
-    h1, h2, h3, p { margin: 0; }
-    h1 { max-width: 12ch; font-size: clamp(3rem, 7vw, 6.2rem); line-height: .98; letter-spacing: -.06em; }
-    h2 { font-size: clamp(2rem, 4vw, 3.2rem); line-height: 1.12; letter-spacing: -.045em; }
-    h3 { font-size: 1.3rem; line-height: 1.25; }
-    p { color: var(--muted); }
-    .intro { margin-block: 1.5rem; max-width: 44ch; font-size: 1.125rem; }
-    .label { color: var(--accent); font-size: .875rem; letter-spacing: .08em; text-transform: uppercase; margin-bottom: .9rem; }
-    .actions { display: flex; gap: .75rem 1.25rem; flex-wrap: wrap; align-items: center; }
-    .button { display: inline-block; padding: .6rem .95rem; border-radius: .25rem; background: var(--accent); color: #10251e; font-weight: 700; text-decoration: none; }
-    .button:hover { text-decoration: underline; }
-    .flow {
-      margin: 0; padding: 1.4rem; border: 1px solid var(--line); border-radius: .5rem;
-      background-color: #131d2e;
-      background-image: linear-gradient(#ffffff0b 1px, transparent 1px), linear-gradient(90deg, #ffffff0b 1px, transparent 1px);
-      background-size: 20px 20px;
-    }
-    .flow figcaption { color: var(--muted); font-weight: 650; }
-    .flow ol { display: grid; gap: .65rem; margin: 1rem 0 0; padding: 0; list-style: none; }
-    .flow li { padding: .5rem .7rem; border-left: 2px solid var(--accent); background: #1e2c42; font-size: .875rem; }
-    .flow li span { color: var(--muted); display: block; }
-    .section { padding-block: clamp(3rem, 6vw, 5rem); }
-    .section p { margin-top: .65rem; }
-    .projects { position: relative; isolation: isolate; margin-top: -2.5rem; }
-    .projects::before { content: ""; position: absolute; inset: 0; z-index: -1; background: var(--surface); clip-path: polygon(0 2.5rem, 100% 0, 100% 100%, 0 100%); }
-    .projects .wrap { padding-top: 1.25rem; }
-    .project-list { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem; margin-top: 1.75rem; }
-    .project { padding: clamp(1rem, 3vw, 1.65rem); background: var(--background); border: 1px solid var(--line); border-radius: .4rem; }
-    .meta { color: var(--accent); font-size: .875rem; }
-    .project .meta { margin: 0 0 .65rem; }
-    .project a { display: inline-block; margin-top: .85rem; }
-    .journal .wrap { display: grid; grid-template-columns: 1fr 1.6fr; gap: 1.5rem 3rem; }
-    details { border-top: 1px solid var(--line); padding: .9rem 0; }
-    details:last-child { border-bottom: 1px solid var(--line); }
-    summary { cursor: pointer; font-weight: 650; }
-    summary:hover { color: var(--accent); }
-    details p { padding-inline-start: 1.25rem; }
-    .about { background: var(--surface); }
-    .about p { max-width: 60ch; }
-    footer { padding-block: 1.25rem; color: var(--muted); font-size: .875rem; }
-    footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; gap: .5rem 1rem; }
-    @media (max-width: 700px) {
-      .hero .wrap, .journal .wrap { grid-template-columns: 1fr; }
-      .hero .wrap { gap: 2.25rem; }
-      .flow { max-width: 28rem; }
-    }
-    @media (max-width: 480px) {
-      .wrap { width: calc(100% - 2rem); }
-      .project-list { grid-template-columns: 1fr; }
-      nav ul { gap: 0 1rem; }
-    }
-  </style>
+  <link rel="stylesheet" href="./styles.css">
+  <script src="./journal.js" defer></script>
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
@@ -119,14 +34,6 @@
             <a href="#journal">Read the journal</a>
           </div>
         </div>
-        <figure class="flow">
-          <figcaption>How this site gets published</figcaption>
-          <ol>
-            <li>Edit <span>Update index.html</span></li>
-            <li>Commit <span>Save the change in GitHub</span></li>
-            <li>Deploy <span>GitHub Pages serves the site</span></li>
-          </ol>
-        </figure>
       </div>
     </section>
     <section class="section projects" id="projects" aria-labelledby="projects-title">
@@ -154,18 +61,38 @@
           <p>Notes on setting things up, solving problems, and making design decisions.</p>
         </div>
         <div>
-          <details open>
-            <summary>Getting a first page online</summary>
-            <p>I started with a single <code>index.html</code> file in the repository root. GitHub Pages serves it as the homepage, so a small HTML edit is enough to change what visitors see.</p>
-          </details>
-          <details>
-            <summary>Choosing how to organise the site</summary>
-            <p>Projects and journal entries live on the same page for now. Section links let readers jump directly to either one, and longer articles can get their own pages as the journal grows.</p>
-          </details>
-          <details>
-            <summary>Keeping the layout usable on phones</summary>
-            <p>Project cards stack on narrow screens, and the navigation links wrap so the journal stays easy to find without opening a menu.</p>
-          </details>
+          <div class="journal-tools" id="journal-tools" hidden>
+            <label>Filter by tag
+              <select id="journal-tag">
+                <option value="">All tags</option>
+              </select>
+            </label>
+            <label>Sort entries
+              <select id="journal-sort">
+                <option value="default">Default order</option>
+                <option value="tag">Primary tag (A–Z)</option>
+                <option value="title">Title (A–Z)</option>
+              </select>
+            </label>
+          </div>
+          <p class="journal-results" id="journal-results" role="status" hidden></p>
+          <ul class="journal-list" id="journal-list">
+            <li>
+              <h3><a href="./journal/first-page-online.html">Getting a first page online</a></h3>
+              <p>How a single HTML file became a public site, and how to tell when a change is live.</p>
+              <ul class="tags" aria-label="Tags"><li>GitHub Pages</li><li>HTML</li></ul>
+            </li>
+            <li>
+              <h3><a href="./journal/organising-the-site.html">Choosing how to organise the site</a></h3>
+              <p>Why the homepage links to a journal index and each entry has a page of its own.</p>
+              <ul class="tags" aria-label="Tags"><li>Site design</li><li>HTML</li></ul>
+            </li>
+            <li>
+              <h3><a href="./journal/layout-on-phones.html">Keeping the layout usable on phones</a></h3>
+              <p>How wrapping navigation and stacking content help the site work on narrow screens.</p>
+              <ul class="tags" aria-label="Tags"><li>CSS</li><li>Accessibility</li></ul>
+            </li>
+          </ul>
         </div>
       </div>
     </section>

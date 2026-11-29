@@ -26,9 +26,9 @@ In the past I've used rack mounted servers either from HP or Dell, whilst these 
 
 What I will be using:
 
-x3 Optiplex 3040 16gb memory, 1tb storage.
-x1 TPlink 16 port switch (TL-SG1016DE)
-x1 Router with VLAN, Firewall and VPN capabilties
+1) x3 Optiplex 3040 16gb memory, 1tb storage.
+2) x1 TPlink 16 port switch (TL-SG1016DE)
+3) x1 Router with VLAN, Firewall and VPN capabilties
 
 #### Reasoning
 
@@ -53,17 +53,17 @@ I've wrote an intial list of software below that I will be deploying, rather tha
 
 #### Core Infrastructure
 
-Hashicorp Vault - Secret Management / Certificate Authority
-Authentik - Identity Provider
-Cilium - Container Network Interface
-Longhorn - Container Storage Interface
-Prometheus/Grafana - Monitoring
-CoreDNS - DNS
-Cert-manager - Certificate management in Kubernetes
+- Hashicorp Vault - Secret Management / Certificate Authority
+- Authentik - Identity Provider
+- Cilium - Container Network Interface
+- Longhorn - Container Storage Interface
+- Prometheus/Grafana - Monitoring
+- CoreDNS - DNS
+- Cert-manager - Certificate management in Kubernetes
 
 #### Applications
 
-Vault Warden - Password Manager
-Netbird - VPN Gateway
-Immich  - iCloud but local
-NextCloud - Google Drive but local
+- Vault Warden - Password Manager
+- Netbird - VPN Gateway
+- Immich  - iCloud but local
+- NextCloud - Google Drive but local

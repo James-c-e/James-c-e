@@ -66,8 +66,10 @@ p { color: var(--muted); }
 .tags li { padding: .1rem .55rem; border: 1px solid var(--line); border-radius: .25rem; color: var(--text); font-size: .875rem; }
 .entry { max-width: 46rem; margin-inline: auto; }
 .entry h1 { max-width: none; margin-top: 1.25rem; font-size: clamp(2.65rem, 6vw, 4.5rem); }
-.entry section { margin-top: 2rem; }
-.entry section h2 { font-size: 1.45rem; letter-spacing: -.015em; }
+.entry-content { margin-top: 2rem; overflow-wrap: anywhere; }
+.entry-content h2 { margin-top: 2rem; font-size: 1.45rem; letter-spacing: -.015em; }
+.entry-content p, .entry-content ul, .entry-content ol { margin-top: .65rem; }
+.entry-content img { max-width: 100%; height: auto; }
 .entry .intro { max-width: none; }
 @media (max-width: 700px) {
   .journal .wrap { grid-template-columns: 1fr; }

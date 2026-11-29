@@ -1,3 +1,5 @@
+---
+---
 <!doctype html>
 <html lang="en">
 <head>
@@ -46,21 +48,19 @@
           </div>
           <p class="journal-results" id="journal-results" role="status" hidden></p>
           <ul class="journal-list" id="journal-list">
+            {% for entry in site.journal_entries %}
             <li>
-              <h3><a href="./first-page-online.html">Getting a first page online</a></h3>
-              <p>How a single HTML file became a public site, and how to tell when a change is live.</p>
-              <ul class="tags" aria-label="Tags"><li>GitHub Pages</li><li>HTML</li></ul>
+              <h3><a href="./{{ entry.url | split: '/' | last | escape }}">{{ entry.title | escape }}</a></h3>
+              <p>{{ entry.summary | escape }}</p>
+              {% if entry.tags and entry.tags != empty %}
+              <ul class="tags" aria-label="Tags">
+                {% for tag in entry.tags %}
+                <li>{{ tag | escape }}</li>
+                {% endfor %}
+              </ul>
+              {% endif %}
             </li>
-            <li>
-              <h3><a href="./organising-the-site.html">Choosing how to organise the site</a></h3>
-              <p>Why the homepage links to a journal index and each entry has a page of its own.</p>
-              <ul class="tags" aria-label="Tags"><li>Site design</li><li>HTML</li></ul>
-            </li>
-            <li>
-              <h3><a href="./layout-on-phones.html">Keeping the layout usable on phones</a></h3>
-              <p>How wrapping navigation and stacking content help the site work on narrow screens.</p>
-              <ul class="tags" aria-label="Tags"><li>CSS</li><li>Accessibility</li></ul>
-            </li>
+            {% endfor %}
           </ul>
         </div>
       </div>

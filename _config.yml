@@ -1,0 +1,11 @@
+collections:
+  journal_entries:
+    output: true
+    permalink: /journal/:name.html
+
+defaults:
+  - scope:
+      path: ""
+      type: journal_entries
+    values:
+      layout: journal-entry

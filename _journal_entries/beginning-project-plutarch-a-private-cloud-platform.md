@@ -26,9 +26,9 @@ In the past I've used rack mounted servers either from HP or Dell, whilst these 
 
 What I will be using:
 
-1) x3 Optiplex 3040 16gb memory, 1tb storage.
-2) x1 TPlink 16 port switch (TL-SG1016DE)
-3) x1 Router with VLAN, Firewall and VPN capabilties
+1. x3 Optiplex 3040 16gb memory, 1tb storage.
+2. x1 TPlink 16 port switch (TL-SG1016DE)
+3. x1 Router with VLAN, Firewall and VPN capabilties
 
 #### Reasoning
 

@@ -6,18 +6,17 @@
   <meta name="description" content="James's personal site for projects and engineering notes.">
   <title>James | Projects & Engineering Journal</title>
   <link rel="stylesheet" href="./styles.css">
-  <script src="./journal.js" defer></script>
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
   <header class="site-header" id="top">
     <div class="wrap">
-      <a class="brand" href="#top"><span class="brand-mark" aria-hidden="true">[ / ]</span> James</a>
+      <a class="brand" href="./"><span class="brand-mark" aria-hidden="true">[ / ]</span> James</a>
       <nav aria-label="Main navigation">
         <ul>
-          <li><a href="#projects">Projects</a></li>
-          <li><a href="#journal">Engineering Journal</a></li>
-          <li><a href="#about">About</a></li>
+          <li><a href="./" aria-current="page">Home</a></li>
+          <li><a href="./projects/">Projects</a></li>
+          <li><a href="./journal/">Engineering Journal</a></li>
         </ul>
       </nav>
     </div>
@@ -30,77 +29,11 @@
           <h1 id="home-title">Projects and engineering notes.</h1>
           <p class="intro">A place for things I build, experiments I try, and notes on what I learn along the way.</p>
           <div class="actions">
-            <a class="button" href="#projects">Browse projects</a>
-            <a href="#journal">Read the journal</a>
+            <a class="button" href="./projects/">Browse projects</a>
+            <a href="./journal/">Read the journal</a>
+            <a href="https://github.com/James-c-e">Find me on GitHub</a>
           </div>
         </div>
-      </div>
-    </section>
-    <section class="section projects" id="projects" aria-labelledby="projects-title">
-      <div class="wrap">
-        <h2 id="projects-title">Projects</h2>
-        <div class="project-list">
-          <article class="project">
-            <p class="meta">GitHub Pages · HTML · CSS</p>
-            <h3>This website</h3>
-            <p>A static personal site with a project archive and engineering notes.</p>
-            <a href="https://github.com/James-c-e/James-c-e">View the source on GitHub</a>
-          </article>
-          <article class="project">
-            <p class="meta">Example project</p>
-            <h3>Browser timing tool</h3>
-            <p>A sample project idea for recording timings in the browser and comparing runs side by side.</p>
-          </article>
-        </div>
-      </div>
-    </section>
-    <section class="section journal" id="journal" aria-labelledby="journal-title">
-      <div class="wrap">
-        <div>
-          <h2 id="journal-title">Engineering Journal</h2>
-          <p>Notes on setting things up, solving problems, and making design decisions.</p>
-        </div>
-        <div>
-          <div class="journal-tools" id="journal-tools" hidden>
-            <label>Filter by tag
-              <select id="journal-tag">
-                <option value="">All tags</option>
-              </select>
-            </label>
-            <label>Sort entries
-              <select id="journal-sort">
-                <option value="default">Default order</option>
-                <option value="tag">Primary tag (A–Z)</option>
-                <option value="title">Title (A–Z)</option>
-              </select>
-            </label>
-          </div>
-          <p class="journal-results" id="journal-results" role="status" hidden></p>
-          <ul class="journal-list" id="journal-list">
-            <li>
-              <h3><a href="./journal/first-page-online.html">Getting a first page online</a></h3>
-              <p>How a single HTML file became a public site, and how to tell when a change is live.</p>
-              <ul class="tags" aria-label="Tags"><li>GitHub Pages</li><li>HTML</li></ul>
-            </li>
-            <li>
-              <h3><a href="./journal/organising-the-site.html">Choosing how to organise the site</a></h3>
-              <p>Why the homepage links to a journal index and each entry has a page of its own.</p>
-              <ul class="tags" aria-label="Tags"><li>Site design</li><li>HTML</li></ul>
-            </li>
-            <li>
-              <h3><a href="./journal/layout-on-phones.html">Keeping the layout usable on phones</a></h3>
-              <p>How wrapping navigation and stacking content help the site work on narrow screens.</p>
-              <ul class="tags" aria-label="Tags"><li>CSS</li><li>Accessibility</li></ul>
-            </li>
-          </ul>
-        </div>
-      </div>
-    </section>
-    <section class="section about" id="about" aria-labelledby="about-title">
-      <div class="wrap">
-        <h2 id="about-title">About</h2>
-        <p>I’m James. This site is where I collect my projects and write down what I learn while building them.</p>
-        <p><a href="https://github.com/James-c-e">Find me on GitHub</a></p>
       </div>
     </section>
   </main>

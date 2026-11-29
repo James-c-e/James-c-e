@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Browse engineering notes by topic or title.">
+  <title>Engineering Journal | James</title>
+  <link rel="stylesheet" href="../styles.css">
+  <script src="../journal.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header" id="top">
+    <div class="wrap">
+      <a class="brand" href="../"><span class="brand-mark" aria-hidden="true">[ / ]</span> James</a>
+      <nav aria-label="Main navigation">
+        <ul>
+          <li><a href="../">Home</a></li>
+          <li><a href="../projects/">Projects</a></li>
+          <li><a href="../journal/" aria-current="page">Engineering Journal</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+  <main class="interior" id="main">
+    <section class="section journal" id="journal" aria-labelledby="journal-title">
+      <div class="wrap">
+        <div>
+          <h1 class="page-title" id="journal-title">Engineering Journal</h1>
+          <p>Notes on setting things up, solving problems, and making design decisions.</p>
+        </div>
+        <div>
+          <div class="journal-tools" id="journal-tools" hidden>
+            <label>Filter by tag
+              <select id="journal-tag">
+                <option value="">All tags</option>
+              </select>
+            </label>
+            <label>Sort entries
+              <select id="journal-sort">
+                <option value="default">Default order</option>
+                <option value="tag">Primary tag (A–Z)</option>
+                <option value="title">Title (A–Z)</option>
+              </select>
+            </label>
+          </div>
+          <p class="journal-results" id="journal-results" role="status" hidden></p>
+          <ul class="journal-list" id="journal-list">
+            <li>
+              <h3><a href="./first-page-online.html">Getting a first page online</a></h3>
+              <p>How a single HTML file became a public site, and how to tell when a change is live.</p>
+              <ul class="tags" aria-label="Tags"><li>GitHub Pages</li><li>HTML</li></ul>
+            </li>
+            <li>
+              <h3><a href="./organising-the-site.html">Choosing how to organise the site</a></h3>
+              <p>Why the homepage links to a journal index and each entry has a page of its own.</p>
+              <ul class="tags" aria-label="Tags"><li>Site design</li><li>HTML</li></ul>
+            </li>
+            <li>
+              <h3><a href="./layout-on-phones.html">Keeping the layout usable on phones</a></h3>
+              <p>How wrapping navigation and stacking content help the site work on narrow screens.</p>
+              <ul class="tags" aria-label="Tags"><li>CSS</li><li>Accessibility</li></ul>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer>
+    <div class="wrap">
+      <a href="#top">Back to top</a>
+      <span>Design inspired by <a href="https://html5up.net/solid-state">Solid State by HTML5 UP</a></span>
+    </div>
+  </footer>
+</body>
+</html>

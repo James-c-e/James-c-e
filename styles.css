@@ -24,7 +24,8 @@ a:hover { text-decoration-thickness: .15em; }
 nav ul { list-style: none; margin: 0; padding: 0; gap: 0 1.4rem; }
 nav a, .brand { display: inline-flex; align-items: center; min-height: 44px; text-decoration: none; }
 nav a { color: var(--text); font-size: .925rem; }
-nav a:hover { color: var(--accent); }
+nav a:hover, nav a[aria-current="page"], nav a.current-section { color: var(--accent); }
+nav a[aria-current="page"], nav a.current-section { text-decoration: underline; }
 .brand { gap: .65rem; color: var(--text); font-weight: 750; }
 .brand-mark, .label, .meta { font-family: ui-monospace, Consolas, monospace; }
 .brand-mark { color: var(--accent); font-weight: 500; }
@@ -44,9 +45,8 @@ p { color: var(--muted); }
 .button:hover { text-decoration: underline; }
 .section { padding-block: clamp(3rem, 6vw, 5rem); }
 .section p { margin-top: .65rem; }
-.projects { position: relative; isolation: isolate; margin-top: -2.5rem; }
-.projects::before { content: ""; position: absolute; inset: 0; z-index: -1; background: var(--surface); clip-path: polygon(0 2.5rem, 100% 0, 100% 100%, 0 100%); }
-.projects .wrap { padding-top: 1.25rem; }
+.interior { background: radial-gradient(ellipse at 85% 0%, #233652, transparent 60%); }
+.page-title { max-width: none; font-size: clamp(2.6rem, 6vw, 4.5rem); }
 .project-list { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem; margin-top: 1.75rem; }
 .project { padding: clamp(1rem, 3vw, 1.65rem); background: var(--background); border: 1px solid var(--line); border-radius: .4rem; }
 .meta { color: var(--accent); font-size: .875rem; }
@@ -69,8 +69,6 @@ p { color: var(--muted); }
 .entry section { margin-top: 2rem; }
 .entry section h2 { font-size: 1.45rem; letter-spacing: -.015em; }
 .entry .intro { max-width: none; }
-.about { background: var(--surface); }
-.about p { max-width: 60ch; }
 footer { padding-block: 1.25rem; color: var(--muted); font-size: .875rem; }
 footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; gap: .5rem 1rem; }
 @media (max-width: 700px) {
@@ -81,3 +79,5 @@ footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; g
   .project-list { grid-template-columns: 1fr; }
   nav ul { gap: 0 1rem; }
 }
+body { min-height: 100vh; display: flex; flex-direction: column; }
+main { flex: 1; }

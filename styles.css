@@ -71,11 +71,30 @@ p { color: var(--muted); }
 .entry-content h3 { margin-top: 1.5rem; }
 .entry-content p, .entry-content ul, .entry-content ol { margin-top: .65rem; }
 .entry-content img { max-width: 100%; height: auto; }
+.entry-content table {
+  width: 100%;
+  margin-block: 1rem 1.5rem;
+  border-collapse: collapse;
+  font-size: .95rem;
+  line-height: 1.45;
+}
+.entry-content th,
+.entry-content td {
+  padding: .6rem .8rem;
+  border-bottom: 1px solid var(--line);
+  text-align: left;
+  vertical-align: top;
+}
+.entry-content th {
+  background: var(--surface);
+}
 .entry .intro { max-width: none; }
 @media (max-width: 700px) {
   .journal .wrap { grid-template-columns: 1fr; }
 }
 @media (max-width: 480px) {
+  .entry-content table { font-size: .8125rem; }
+  .entry-content th, .entry-content td { padding: .45rem .35rem; }
   .wrap { width: calc(100% - 2rem); }
   .project-list { grid-template-columns: 1fr; }
   nav ul { gap: 0 1rem; }

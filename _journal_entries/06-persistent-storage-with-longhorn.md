@@ -1,6 +1,7 @@
 ---
 permalink: /journal/persistent-storage-with-longhorn.html
 reading_order: 6
+published_on: "2026-12-24"
 written_on: "2026-12-24"
 title: "Persistent storage with Longhorn"
 summary: "How I moved a volume between machines and checked where Longhorn kept its copies."

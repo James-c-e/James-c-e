@@ -1,6 +1,7 @@
 ---
 permalink: /journal/installing-cilium-on-talos.html
 reading_order: 5
+published_on: "2026-12-24"
 written_on: "2026-12-20"
 title: "Installing Cilium on Talos"
 summary: "How I gave Kubernetes pods a network and checked that a web page was reachable across the cluster."

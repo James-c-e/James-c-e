@@ -1,6 +1,7 @@
 ---
 permalink: /journal/using-pxe-with-talos.html
 reading_order: 3
+published_on: "2026-12-24"
 written_on: "2026-12-10"
 title: "Using PXE with Talos"
 summary: "How I used Sidero Labs Booter to start Talos over the network and check the installation disk."

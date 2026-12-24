@@ -1,6 +1,7 @@
 ---
 permalink: /journal/configuring-talos-with-terraform.html
 reading_order: 4
+published_on: "2026-12-24"
 written_on: "2026-12-20"
 title: "Configuring Talos with Terraform"
 summary: "How I turned machines waiting in maintenance mode into a Kubernetes cluster I could rebuild."

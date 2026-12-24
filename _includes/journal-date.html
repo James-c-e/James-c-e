@@ -1,0 +1,10 @@
+{% if include.entry.published_on %}
+  {% assign entry_date = include.entry.published_on %}
+  {% assign date_label = "Published" %}
+{% elsif include.entry.written_on %}
+  {% assign entry_date = include.entry.written_on %}
+  {% assign date_label = "Written" %}
+{% endif %}
+{% if entry_date %}
+  <p class="journal-date">{{ date_label }} <time datetime="{{ entry_date | date: '%Y-%m-%d' }}">{{ entry_date | date: '%-d %B %Y' }}</time></p>
+{% endif %}

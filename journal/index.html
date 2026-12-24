@@ -40,7 +40,7 @@
             </label>
             <label>Sort entries
               <select id="journal-sort">
-                <option value="default">Default order</option>
+                <option value="default">Reading order</option>
                 <option value="tag">Primary tag (A–Z)</option>
                 <option value="title">Title (A–Z)</option>
               </select>
@@ -48,9 +48,11 @@
           </div>
           <p class="journal-results" id="journal-results" role="status" hidden></p>
           <ul class="journal-list" id="journal-list">
-            {% for entry in site.journal_entries %}
+            {% assign journal_entries = site.journal_entries | sort: "reading_order", "last" %}
+            {% for entry in journal_entries %}
             <li>
               <h3><a href="./{{ entry.url | split: '/' | last | escape }}">{{ entry.title | escape }}</a></h3>
+              {% include journal-date.html entry=entry %}
               <p>{{ entry.summary | escape }}</p>
               {% if entry.tags and entry.tags != empty %}
               <ul class="tags" aria-label="Tags">
